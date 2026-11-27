@@ -1,6 +1,6 @@
 # FFmpeg in UnitPlayer for Android
 
-UnitPlayer 1.8 and later include a small FFmpeg decoding library (`libffmpegJNI.so`). It is used only for audio formats the phone can't decode itself; since 1.9 those are ALAC (Apple Lossless), APE (Monkey's Audio), WavPack, TTA and TAK. FFmpeg is licensed under the GNU Lesser General Public License 2.1; this folder holds the exact source code used and how it was built.
+UnitPlayer 1.8 and later include a small FFmpeg decoding library (`libffmpegJNI.so`). It is used only for audio formats the phone can't decode itself; since 1.9 those are ALAC (Apple Lossless), APE (Monkey's Audio), WavPack, TTA and TAK, and since 1.11 also the film soundtrack formats AC-3, E-AC-3, DTS and TrueHD (with MLP). FFmpeg is licensed under the GNU Lesser General Public License 2.1; this folder holds the exact source code used and how it was built.
 
 ## Source
 
@@ -13,7 +13,7 @@ UnitPlayer 1.8 and later include a small FFmpeg decoding library (`libffmpegJNI.
 - AndroidX Media3 `1.11.1` (commit `8c6678b657ede1e7883fc164ef73ed483c7796c3`), its `libraries/decoder_ffmpeg` module (Apache 2.0) for the Java side and the JNI glue, with the changes listed below
 - FFmpeg 7.1 as above. Media3's notes mention FFmpeg 6.0, but its JNI code only needs APIs available since 5.1 (`ch_layout`, `swr_alloc_set_opts2`), so 7.1 builds as is
 - Android NDK r29 (`29.0.14206865`), CMake 4.1.2
-- Configure: `--disable-everything --enable-decoder=alac --enable-decoder=ape --enable-decoder=wavpack --enable-decoder=tta --enable-decoder=tak --enable-swresample`. No GPL or non-free parts are enabled
+- Configure: `--disable-everything --enable-decoder=alac --enable-decoder=ape --enable-decoder=wavpack --enable-decoder=tta --enable-decoder=tak --enable-decoder=ac3 --enable-decoder=eac3 --enable-decoder=dca --enable-decoder=truehd --enable-decoder=mlp --enable-swresample`. No GPL or non-free parts are enabled
 - Four CPU types: arm64-v8a, armeabi-v7a, x86_64, x86. The 64-bit libraries are aligned to 16 KB pages
 
 ## Changes to the JNI glue (1.9)
@@ -37,7 +37,7 @@ ln -s "$PWD/ffmpeg-7.1" "$M/jni/ffmpeg"
 
 # 1. Our JNI glue over Media3's, then the static FFmpeg libraries
 cp jni/ffmpeg_jni.cc "$M/jni/ffmpeg_jni.cc"
-cd "$M/jni" && ./build_ffmpeg.sh "$M" "$NDK" darwin-x86_64 21 alac ape wavpack tta tak
+cd "$M/jni" && ./build_ffmpeg.sh "$M" "$NDK" darwin-x86_64 21 alac ape wavpack tta tak ac3 eac3 dca truehd mlp
 
 # 2. libffmpegJNI.so for each CPU type
 for ABI in arm64-v8a armeabi-v7a x86_64 x86; do

@@ -1,7 +1,7 @@
 # UnitPlayer-Support
 Privacy Policy for UnitPlayer (iPhone and Android)
 
-Effective date: November 7, 2026
+Effective date: November 27, 2026
 
 UnitPlayer is a video and music player made by UnitApp. It does not collect, store or share any personal data. There are no accounts, no ads, no analytics and no tracking. Everything the app keeps stays on your device.
 
@@ -35,6 +35,8 @@ Settings › About has an optional "Buy the Developer a Coffee". It is paid enti
 ## Private space (Android)
 
 Videos you move into a private space are encrypted and kept only in the app's private storage on your phone. They are never sent anywhere. Passwords, patterns, recovery codes and key files are not sent anywhere either, and we have no copy of them: if you lose both the password and the recovery code, nobody can open the space, including us. Uninstalling the app can delete these videos. If you turn on fingerprint for a space, Android does the fingerprint check; the app never receives your fingerprint.
+
+Since version 1.11 you can export a video, or a whole space as a backup, as private files to a place you choose with Android's file picker (a folder on your phone, a memory card, or a cloud folder your phone shows there). They stay encrypted with the password you pick; the app itself sends them nowhere. Private files you open in the app are played the same way and are not decrypted to storage. Pictures you save from a video with “Save current frame” go to your phone's Pictures/UnitPlayer folder; the app sends nothing anywhere.
 
 ## What stays on your device
 
