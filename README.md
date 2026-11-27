@@ -36,7 +36,7 @@ Settings › About has an optional "Buy the Developer a Coffee". It is paid enti
 
 Videos you move into a private space are encrypted and kept only in the app's private storage on your phone. They are never sent anywhere. Passwords, patterns, recovery codes and key files are not sent anywhere either, and we have no copy of them: if you lose both the password and the recovery code, nobody can open the space, including us. Uninstalling the app can delete these videos. If you turn on fingerprint for a space, Android does the fingerprint check; the app never receives your fingerprint.
 
-Since version 1.11 you can export a video, or a whole space as a backup, as private files to a place you choose with Android's file picker (a folder on your phone, a memory card, or a cloud folder your phone shows there). They stay encrypted with the password you pick; the app itself sends them nowhere. Private files you open in the app are played the same way and are not decrypted to storage. Pictures you save from a video with “Save current frame” go to your phone's Pictures/UnitPlayer folder; the app sends nothing anywhere.
+Since version 1.11, UnitPlayer writes encrypted private exports and backups to the location you select in Android's file picker. If you choose a cloud folder, its provider may upload or sync those files. UnitPlayer decrypts private videos as it plays them, without saving a decrypted video file. “Save current frame” writes a JPEG to Pictures/UnitPlayer. UnitPlayer does not upload these exports or saved frames itself. When you browse a network server or play a network video, UnitPlayer connects to the selected server or source.
 
 ## What stays on your device
 
