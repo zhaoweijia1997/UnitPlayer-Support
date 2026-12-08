@@ -1,7 +1,7 @@
 # UnitPlayer-Support
 Privacy Policy for UnitPlayer (iPhone and Android)
 
-Effective date: November 28, 2026
+Effective date: December 8, 2026
 
 UnitPlayer is a video and music player made by UnitApp. It does not collect, store or share any personal data. There are no accounts, no ads, no analytics and no tracking. Everything the app keeps stays on your device.
 
@@ -24,9 +24,13 @@ Music, and a video's sound if you choose, keep playing when you leave the app. A
 
 After you have used the app for a while, Google Play's own rating card may appear once in a while, so you can rate the app without leaving it. It is shown and handled entirely by Google Play under the [Google Privacy Policy](https://policies.google.com/privacy); we don't receive your rating or review through the app. Settings › About also has a link to the app's Google Play page.
 
-## Payments
+## Buying the developer a coffee (Android)
 
-UnitPlayer has no purchases of any kind. Earlier versions (up to 1.11) had an optional "Buy the Developer a Coffee" paid through Google Play; it was removed in version 1.11.1. Any past purchase stays in your Google Play account; the app keeps no record of it.
+Settings › About has an optional "Buy the Developer a Coffee". It is paid entirely through Google Play's billing system and unlocks nothing; the app works the same either way.
+
+- Google Play handles the payment. We never see your payment details, name or email. Google tells the app only that a purchase went through, so it can say thank you.
+- The app talks to Google Play's billing service only while that card is open (or once at start, if a payment was still pending). Google's billing library may send Google basic diagnostic information about that connection. This is handled by Google under the [Google Privacy Policy](https://policies.google.com/privacy); we don't receive it.
+- The app keeps no record of purchases. Your purchase history is in your Google Play account.
 
 ## Private space (Android)
 
@@ -40,7 +44,7 @@ Playback positions, your music queue and playlists, how often songs were played,
 
 ## Third parties
 
-UnitPlayer contains no advertising or analytics services and shares no data with third parties. The optional rating card is handled by Google Play, as described above. The app includes open-source libraries (listed in Settings › About › Open-source licenses), among them FFmpeg for some audio formats; they run on your device and send nothing anywhere.
+UnitPlayer contains no advertising or analytics services and shares no data with third parties. Payments for the optional coffee and the optional rating card are handled by Google Play, as described above. The app includes open-source libraries (listed in Settings › About › Open-source licenses), among them FFmpeg for some audio formats; they run on your device and send nothing anywhere.
 
 ## Children
 
