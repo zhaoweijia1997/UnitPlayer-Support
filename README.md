@@ -1,7 +1,7 @@
 # UnitPlayer-Support
 Privacy Policy for UnitPlayer (iPhone and Android)
 
-Effective date: December 8, 2026
+Effective date: December 18, 2026
 
 UnitPlayer is a video and music player made by UnitApp. It does not collect, store or share any personal data. There are no accounts, no ads, no analytics and no tracking. Everything the app keeps stays on your device.
 
@@ -32,6 +32,12 @@ Settings › About has an optional "Buy the Developer a Coffee". It is paid enti
 - The app talks to Google Play's billing service only while that card is open (or once at start, if a payment was still pending). Google's billing library may send Google basic diagnostic information about that connection. This is handled by Google under the [Google Privacy Policy](https://policies.google.com/privacy); we don't receive it.
 - The app keeps no record of purchases. Your purchase history is in your Google Play account.
 
+## In-app purchases and exported files (Android)
+
+UnitPlayer offers an optional one-time purchase that unlocks video editing features (trimming and transcoding). Purchases are processed by Google Play; we do not receive or store your payment details. The app checks your purchase status with Google Play only to enable the features you bought, and Google's billing library may send Google basic diagnostic information about that connection, handled by Google under the [Google Privacy Policy](https://policies.google.com/privacy); we don't receive it.
+
+When you trim or transcode a video, the result is saved on your device, to your Movies/UnitPlayer folder or a folder you choose. Editing and transcoding happen entirely on your device, and exported files are never uploaded by the app.
+
 ## Private space (Android)
 
 Videos you move into a private space are encrypted and kept only in the app's private storage on your phone. They are never sent anywhere. Passwords, patterns, recovery codes and key files are not sent anywhere either, and we have no copy of them: if you lose both the password and the recovery code, nobody can open the space, including us. Uninstalling the app can delete these videos. If you turn on fingerprint for a space, Android does the fingerprint check; the app never receives your fingerprint.
@@ -40,11 +46,11 @@ Since version 1.11, UnitPlayer writes encrypted private exports and backups to t
 
 ## What stays on your device
 
-Playback positions, your music queue and playlists, how often songs were played, lyrics timing adjustments, settings and your list of servers are stored on your device only. You can clear the playback history in Settings, and everything is removed when you uninstall the app.
+Playback positions, your music queue and playlists, how often songs were played, lyrics timing adjustments, settings (including themes, any custom background picture you pick and your home-screen layout) and your list of servers are stored on your device only. You can clear the playback history in Settings, and everything is removed when you uninstall the app.
 
 ## Third parties
 
-UnitPlayer contains no advertising or analytics services and shares no data with third parties. Payments for the optional coffee and the optional rating card are handled by Google Play, as described above. The app includes open-source libraries (listed in Settings › About › Open-source licenses), among them FFmpeg for some audio formats; they run on your device and send nothing anywhere.
+UnitPlayer contains no advertising or analytics services and shares no data with third parties. Payments for the optional coffee, the optional video-editing unlock and the optional rating card are handled by Google Play, as described above. The app includes open-source libraries (listed in Settings › About › Open-source licenses), among them FFmpeg for some audio formats; they run on your device and send nothing anywhere.
 
 ## Children
 
